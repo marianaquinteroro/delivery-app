@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Store Admin</title>
+  </head>
+  <body>
+    <!-- LOGIN -->
+    <div id="loginScreen">
+      <h2>Store Login</h2>
+
+      <input type="email" id="loginEmail" placeholder="email" />
+      <input type="password" id="loginPassword" placeholder="password" />
+
+      <button id="loginBtn">Login</button>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboardScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+
+      <h2 id="storeName"></h2>
+      <p id="storeStatus"></p>
+      <p id="storeAddress"></p>
+
+      <button id="toggleStoreBtn">Toggle Open/Close</button>
+
+      <h3>Products</h3>
+      <div id="productsContainer"></div>
+
+      <h3>Create Product</h3>
+      <input id="productName" placeholder="Name" />
+      <input id="productDesc" placeholder="Description" />
+      <input id="productPrice" type="number" placeholder="Price" />
+      <button id="createProductBtn">Create Product</button>
+    </div>
+
+    <script src="store.js"></script>
+  </body>
+</html>

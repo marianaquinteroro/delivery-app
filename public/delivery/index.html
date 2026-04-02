@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delivery App</title>
+  </head>
+  <body>
+    <!-- LOGIN -->
+    <div id="loginScreen">
+      <h2>Driver Login</h2>
+      <input id="loginEmail" placeholder="email" />
+      <input id="loginPassword" type="password" placeholder="password" />
+      <button id="loginBtn">Login</button>
+      <p>Demo accounts</p>
+      <p>delivery@email.com / 1234</p>
+    </div>
+
+    <!-- ORDERS LIST -->
+    <div id="ordersScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <h2>Available Orders</h2>
+      <button id="acceptedOrdersBtn">View Accepted Orders</button>
+      <div id="ordersContainer"></div>
+    </div>
+
+    <!-- ORDER DETAIL -->
+    <div id="orderDetailScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <div id="orderDetailContainer"></div>
+    </div>
+
+    <!-- ACCEPTED ORDERS -->
+    <div id="acceptedOrdersScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <h2>Accepted Orders</h2>
+      <div id="acceptedOrdersContainer"></div>
+    </div>
+
+    <script src="delivery.js"></script>
+  </body>
+</html>

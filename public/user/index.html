@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User</title>
+  </head>
+  <body>
+    <!-- Login Screen -->
+    <div id="loginScreen">
+      <div class="login-card">
+        <h2>Welcome</h2>
+        <p>Login to your account</p>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="loginEmail" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="••••••••" />
+        </div>
+        <button class="btn-primary" id="loginBtn">Login</button>
+      </div>
+      <p>Demo accounts</p>
+      <p>ana@email.com / 1234</p>
+    </div>
+
+    <!-- Home Screen -->
+    <div id="homeScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <div class="page-header">
+        <button id="cartBtn">Cart</button>
+        <button id="ordersBtn">My Orders</button>
+        <h2 id="welcomeMsg">Hello <span id="user-name"></span></h2>
+        <p>What would you like to order today?</p>
+      </div>
+      <div class="stores-grid" id="storesGrid"></div>
+    </div>
+
+    <!-- Store Detail Screen -->
+    <div id="storeDetailScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <div id="storeDetailContainer"></div>
+    </div>
+
+    <!-- CART -->
+    <div id="cartScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <div class="page-header"><h2>Cart 🛒</h2></div>
+      <div id="cartContent"></div>
+    </div>
+
+    <!-- CREATE ORDER -->
+    <div id="createOrderScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <h2>Create Order</h2>
+
+      <div id="orderSummary"></div>
+
+      <div>
+        <label>Payment Method</label>
+        <select id="paymentMethod">
+          <option value="card">Card</option>
+          <option value="cash">Cash</option>
+        </select>
+      </div>
+
+      <div>
+        <label>Address</label>
+        <input type="text" id="addressInput" placeholder="Your address" />
+      </div>
+
+      <button id="confirmOrderBtn">Confirm Order</button>
+    </div>
+
+    <!-- ORDERS -->
+    <div id="ordersScreen" style="display: none">
+      <button class="backBtn">⬅ Back</button>
+      <h2>My Orders</h2>
+      <div id="ordersContainer"></div>
+    </div>
+
+    <script src="user.js"></script>
+  </body>
+</html>
